@@ -13,5 +13,5 @@ RelMongo is a framework built in top of Spring Data MongoDB which allows to use 
 *  @OneToMany
 
 ## Wiki contents
-* How it works
-* How to use
+[How it works](https://github.com/kaiso/relmongo/wiki/How-it-works)<br/>
+How to use
