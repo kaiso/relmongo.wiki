@@ -1,0 +1,17 @@
+  
+# **RelMongo**
+   Use associations (references) between collections in MongoDB database.
+
+***
+
+
+## Presentation
+
+RelMongo is a framework built in top of Spring Data MongoDB which allows to use associations between collection like Java Persistence API for relational databases. The framework supports three main annotations:
+*  @EnableRelationalMongo
+*  @OneToOne
+*  @OneToMany
+
+## Wiki contents
+* How it works
+* How to use
