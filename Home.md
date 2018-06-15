@@ -14,4 +14,4 @@ RelMongo is a framework built in top of Spring Data MongoDB which allows to use 
 
 ## Wiki contents
 [How it works](https://github.com/kaiso/relmongo/wiki/How-it-works)<br/>
-How to use
+[Compatibility matrix](https://github.com/kaiso/relmongo/wiki/Compatibility-Matrix)<br/>
