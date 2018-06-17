@@ -15,4 +15,4 @@ RelMongo is a framework built in top of Spring Data MongoDB which allows to use 
 ## Wiki contents
 [How it works](https://github.com/kaiso/relmongo/wiki/How-it-works)<br/>
 [Compatibility matrix](https://github.com/kaiso/relmongo/wiki/Compatibility-Matrix)<br/>
-[How to use aggregations and lookup to query RelMong based objects](https://github.com/kaiso/relmongo/wiki/How-to-make-aggregations-with-lookups-to-make-joins-between-collections)
+[How to use aggregations and lookups to query RelMongo based objects](https://github.com/kaiso/relmongo/wiki/How-to-make-aggregations-with-lookups-to-make-joins-between-collections)
