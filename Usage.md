@@ -1,4 +1,13 @@
-# Usage
+# Quick Start Guide
+First, grab RelMongo dependency into your pom or build.gradle : 
+```xml
+   <dependency>
+      <groupId>io.github.kaiso.relmongo</groupId>
+      <artifactId>relmongo</artifactId>
+      <version>x.y.z</version>
+   </dependency>
+  ```
+See compatibility matrix for versions to use.<br><br>
 RelMongo is very simple to use.<br>
 given two concepts with "one to *" relation<br><br>
 
