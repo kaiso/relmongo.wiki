@@ -9,13 +9,19 @@
 
 ## Presentation
 
-RelMongo is a framework built in top of Spring Data MongoDB which allows to use associations between collection like Java Persistence API for relational databases. The framework supports three main annotations:
-*  @EnableRelationalMongo
-*  @OneToOne
-*  @OneToMany
+RelMongo is a framework built in top of Spring Data MongoDB which allows to use associations between collection like Java Persistence API for relational databases. <br>
+
+The framework enables the following features:
+*  **@EnableRelationalMongo**
+*  **@OneToOne**  to process 1..1 associations
+*  **@OneToMany**  to process 1..N associations
+*  **LAZY** and **EAGER** fetching method
+*  cascading **PERSIST** and **DELETE** methods
+
+***
 
 ## Wiki contents
-[Quick Start](https://github.com/kaiso/relmongo/wiki/Quick-Start-Guide)<br/>
+[Quick Start Guide](https://github.com/kaiso/relmongo/wiki/Quick-Start-Guide)<br/>
 [How it works](https://github.com/kaiso/relmongo/wiki/How-it-works)<br/>
 [Compatibility matrix](https://github.com/kaiso/relmongo/wiki/Compatibility-Matrix)<br/>
 [How to use aggregations and lookups to query RelMongo based objects](https://github.com/kaiso/relmongo/wiki/How-to-make-aggregations-with-lookups-to-make-joins-between-collections)
