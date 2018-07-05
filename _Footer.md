@@ -1,1 +1,1 @@
-© Kais OMRI under the APACHE LICENSE 2.0
+© Copyright Kais OMRI under the [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0)
