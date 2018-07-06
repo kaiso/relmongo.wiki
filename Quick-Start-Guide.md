@@ -21,7 +21,7 @@ given two concepts with "one to *" relation<br><br>
 
 on your Person mongo entity simply add the following annotations from RelMongo :
 ```
-    @OneToMany(fetch=FetchType.EAGER)
+    @OneToMany(fetch=FetchType.EAGER, cascade=CascadeType.PERSIST)
     @JoinProperty(name="cars")
     private List<Car> cars;
 ```
@@ -38,7 +38,6 @@ test your code :
         car.setColor(Color.BLUE);
         String manufacturer = "BMW";
         car.setManufacturer(manufacturer);
-        carRepository.save(car);
         Person person = new Person();
         person.setName("person");
         person.setEmail("person@mail.com");
