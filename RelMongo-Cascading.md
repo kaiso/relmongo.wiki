@@ -25,3 +25,5 @@ The cascade remove defines the fact that if the parent document is removed then 
 The cascade REMOVE is used with the following syntax:
 
 `@OneToMany(cascade=CascadeType.REMOVE)`
+
+**IMPORTANT ! Be carefull when using cascade REMOVE because in MongoDB there is no integrity constraints so the object you remove by cascading operations may still be referenced in another collection**
