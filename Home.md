@@ -16,7 +16,8 @@ The framework enables the following features:
 *  **@OneToOne**  to process 1..1 associations
 *  **@OneToMany**  to process 1..N associations
 *  **LAZY** and **EAGER** fetching method
-*  cascading **PERSIST** and **DELETE** methods
+*  Cascading **PERSIST** and **DELETE** methods
+*  Bidirectional mapping using the `mappedBy`attribute
 
 ***
 
