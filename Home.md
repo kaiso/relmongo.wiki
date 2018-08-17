@@ -23,6 +23,7 @@ The framework enables the following features:
 
 ## Wiki contents
 [Quick Start Guide](https://github.com/kaiso/relmongo/wiki/Quick-Start-Guide)<br/>
+[Bidirectional mapping](https://github.com/kaiso/relmongo/wiki/Bidirectional-mapping)<br/>
 [RelMongo cascading operations](https://github.com/kaiso/relmongo/wiki/RelMongo-Cascading)<br/>
 [How it works](https://github.com/kaiso/relmongo/wiki/How-it-works)<br/>
 [Compatibility matrix](https://github.com/kaiso/relmongo/wiki/Compatibility-Matrix)<br/>
