@@ -29,3 +29,15 @@ To use the OneToMany bidirectinal mapping follow the following example:
     @ManyToOne(mappedBy="cars")
     private Person owner;
 ```
+
+Now, when you find the car, RelMongo automatically loads the associated owner for you : 
+```java
+//create car and person and save them
+...
+person.setCars(Arrays.asList(new Car[] { savedCar }));
+person = repository.save(person);
+
+//retrieve the saved car
+Car car = carRepository.findById(savedCar.getId().toString());
+assertEquals(car.getOwner().getId(), person.getId());
+```
