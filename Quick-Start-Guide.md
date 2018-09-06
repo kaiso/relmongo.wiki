@@ -28,7 +28,7 @@ on your Person mongo entity simply add the following annotations from RelMongo :
 and on your Spring App config class simply add @EnableRelationalMongo annotation:
 ``` 
     ... Other Annotations
-    @EnableRelationalMongo
+    @EnableRelMongo
     public Class AppConfig
     
 ```
