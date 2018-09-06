@@ -12,7 +12,7 @@
 RelMongo is a framework built in top of Spring Data MongoDB which allows to use associations between collection like Java Persistence API for relational databases. <br>
 
 The framework enables the following features:
-*  **@EnableRelationalMongo**
+*  **@EnableRelMongo**
 *  **@OneToOne**  to process 1..1 associations
 *  **@OneToMany**  to process 1..N associations
 *  **LAZY** and **EAGER** fetching method
