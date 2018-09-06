@@ -25,7 +25,7 @@ on your Person mongo entity simply add the following annotations from RelMongo :
     @JoinProperty(name="cars")
     private List<Car> cars;
 ```
-and on your Spring App config class simply add @EnableRelationalMongo annotation:
+and on your Spring App config class simply add @EnableRelMongo annotation:
 ``` 
     ... Other Annotations
     @EnableRelMongo
