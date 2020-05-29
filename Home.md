@@ -1,9 +1,9 @@
 <p align="center">
   <img width="400" height="400" src="https://raw.githubusercontent.com/kaiso/relmongo/master/docs/assets/images/logo.png">
 </p>
-<center>
-   **Java relationship-enabled domain model persistence framework for MongoDB**
-</center><br>
+<p align="center">
+   <b>Java relationship-enabled domain model persistence framework for MongoDB</b>
+</p><br>
 
 ***
 
