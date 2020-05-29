@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="200" height="300" src="https://raw.githubusercontent.com/kaiso/relmongo/master/docs/assets/images/logo.png">
+  <img width="400" height="400" src="https://raw.githubusercontent.com/kaiso/relmongo/master/docs/assets/images/logo.png">
 </p>
 
    Use associations (references) between collections in MongoDB database.
