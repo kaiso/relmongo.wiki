@@ -27,5 +27,5 @@ The framework enables the following features:
 [RelMongo cascading operations](https://github.com/kaiso/relmongo/wiki/RelMongo-Cascading)<br/>
 [How it works](https://github.com/kaiso/relmongo/wiki/How-it-works)<br/>
 [Compatibility matrix](https://github.com/kaiso/relmongo/wiki/Compatibility-Matrix)<br/>
-[How to use aggregations and lookups to query RelMongo based objects](https://github.com/kaiso/relmongo/wiki/How-to-make-aggregations-with-lookups-to-make-joins-between-collections)
+[How to use aggregations and lookups to query RelMongo based objects](https://github.com/kaiso/relmongo/wiki/How-to-make-aggregations-with-lookups-to-make-joins-between-collections)<br/>
 [Indexes automatic creation special considerations](https://github.com/kaiso/relmongo/wiki/Indexes-auto-creation-problem)
