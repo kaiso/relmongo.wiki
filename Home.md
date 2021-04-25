@@ -29,5 +29,5 @@ The framework enables the following features:
 [How it works](https://github.com/kaiso/relmongo/wiki/How-it-works)<br/>
 [Compatibility matrix](https://github.com/kaiso/relmongo/wiki/Compatibility-Matrix)<br/>
 [How to use aggregations and lookups to query RelMongo based objects](https://github.com/kaiso/relmongo/wiki/How-to-make-aggregations-with-lookups-to-make-joins-between-collections)<br/>
-[Indexes automatic creation special considerations](https://github.com/kaiso/relmongo/wiki/Indexes-auto-creation-problem)
+[Indexes automatic creation special considerations](https://github.com/kaiso/relmongo/wiki/Indexes-auto-creation-problem)<br/>
 [Multiple MongoTemplate support](https://github.com/kaiso/relmongo/wiki/Multiple-MongoTemplate-support)
